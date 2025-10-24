@@ -1,0 +1,157 @@
+.category-analysis {
+  margin-top: 3rem;
+}
+
+.category-analysis h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.analysis-grid {
+  margin-bottom: 2rem;
+}
+
+.analysis-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.analysis-stats {
+  margin-bottom: 1rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.stat-value.warning {
+  color: var(--warning-color);
+}
+
+.stat-value.danger {
+  color: var(--danger-color);
+}
+
+.rotation-info {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.percentage-bar {
+  margin-bottom: 1rem;
+}
+
+.percentage-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.bar-container {
+  display: flex;
+  height: 8px;
+  background: var(--surface-light);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.bar-good {
+  background: var(--success-color);
+}
+
+.bar-warning {
+  background: var(--warning-color);
+}
+
+.bar-danger {
+  background: var(--danger-color);
+}
+
+.recommendation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.recommendation-urgent {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--danger-color);
+}
+
+.recommendation-review {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warning-color);
+}
+
+.recommendation-good {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+}
+
+.summary-card {
+  margin-top: 2rem;
+}
+
+.summary-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.summary-stats {
+  display: grid;
+  gap: 1rem;
+}
+
+.summary-stat {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--surface-light);
+  border-radius: 8px;
+}
+
+.summary-label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.summary-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
